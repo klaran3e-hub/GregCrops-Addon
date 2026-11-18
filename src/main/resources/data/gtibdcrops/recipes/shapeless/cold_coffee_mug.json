@@ -1,0 +1,23 @@
+{
+  "type": "gtibdcrops:fluid_shapeless",
+  "ingredients": [
+    {
+      "item": "gtibdcrops:empty_mug"
+    },
+    {
+      "item": "gtibdcrops:coffee_powder"
+    },
+    {
+      "type": "gtceu:fluid_container",
+      "fluid": {
+        "value": {
+          "fluid": "minecraft:water"
+        },
+        "amount": 1000
+      }
+    }
+  ],
+  "result": {
+    "item": "gtibdcrops:cold_coffee_mug"
+  }
+}

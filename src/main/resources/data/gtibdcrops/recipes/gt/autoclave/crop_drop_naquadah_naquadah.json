@@ -1,0 +1,43 @@
+{
+  "type": "gtceu:autoclave",
+  "duration": 67328,
+  "inputs": {
+    "item": [
+      {
+        "content": {
+          "type": "gtceu:sized",
+          "count": 16,
+          "ingredient": {
+            "item": "gtibdcrops:crop_drop_naquadah"
+          }
+        }
+      }
+    ],
+    "fluid": [
+      {
+        "content": {
+          "amount": 53,
+          "value": {
+            "fluid": "gtceu:uu_matter"
+          }
+        }
+      }
+    ]
+  },
+  "outputs": {
+    "item": [
+      {
+        "content": {
+          "item": "gtceu:purified_naquadah_ore"
+        }
+      }
+    ]
+  },
+  "tickInputs": {
+    "eu": [
+      {
+        "content": 384
+      }
+    ]
+  }
+}

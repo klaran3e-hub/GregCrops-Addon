@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "gtibdcrops:crop_drop_tea_leaf",
+    "gtibdcrops:crop_drop_chilly",
+    "gtibdcrops:crop_drop_lemon",
+    "gtibdcrops:crop_drop_tomato",
+    "gtibdcrops:crop_drop_mtomato",
+    "gtibdcrops:crop_drop_grapes",
+    "gtibdcrops:crop_drop_onion",
+    "gtibdcrops:crop_drop_cucumber"
+  ]
+}

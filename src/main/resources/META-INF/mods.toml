@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="See bundled license notices"
+
+[[mods]]
+modId="gtibdcrops"
+version="0.0.1"
+displayName="GregCrops Addon"
+logoFile="gregcrops-logo.png"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/gregcrops-addon"
+authors="klaran3e"
+description="Crop-stick breeding, resource crops, and voltage-tier Crop Managers for GregTech CEu Modern."
+
+[[dependencies.gtibdcrops]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.28,48)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.gtibdcrops]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.gtibdcrops]]
+modId="gtceu"
+mandatory=true
+versionRange="[7.5.3]"
+ordering="AFTER"
+side="BOTH"

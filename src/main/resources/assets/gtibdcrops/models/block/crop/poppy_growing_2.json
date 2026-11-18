@@ -1,0 +1,7 @@
+{
+  "parent": "gtibdcrops:block/crop/growth/cross_827",
+  "textures": {
+    "cross": "minecraft:block/poppy"
+  },
+  "render_type": "minecraft:cutout"
+}

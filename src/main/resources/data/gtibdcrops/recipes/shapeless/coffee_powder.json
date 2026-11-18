@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "gtibdcrops:coffee_beans"
+    }
+  ],
+  "result": {
+    "item": "gtibdcrops:coffee_powder"
+  }
+}

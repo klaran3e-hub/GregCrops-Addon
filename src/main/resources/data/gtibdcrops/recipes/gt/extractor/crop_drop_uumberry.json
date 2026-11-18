@@ -1,0 +1,32 @@
+{
+  "type": "gtceu:extractor",
+  "duration": 128,
+  "inputs": {
+    "item": [
+      {
+        "content": {
+          "item": "gtibdcrops:crop_drop_uumberry"
+        }
+      }
+    ]
+  },
+  "outputs": {
+    "fluid": [
+      {
+        "content": {
+          "amount": 4,
+          "value": {
+            "fluid": "gtceu:uu_matter"
+          }
+        }
+      }
+    ]
+  },
+  "tickInputs": {
+    "eu": [
+      {
+        "content": 4
+      }
+    ]
+  }
+}

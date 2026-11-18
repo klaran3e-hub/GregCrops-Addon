@@ -1,0 +1,7 @@
+{
+  "parent": "gtibdcrops:block/crop/growth/cross_740",
+  "textures": {
+    "cross": "minecraft:block/brown_mushroom"
+  },
+  "render_type": "minecraft:cutout"
+}

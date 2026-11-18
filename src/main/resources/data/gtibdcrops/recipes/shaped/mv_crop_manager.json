@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RSR",
+    "PHP",
+    "CFC"
+  ],
+  "key": {
+    "R": {
+      "item": "gtceu:mv_robot_arm"
+    },
+    "S": {
+      "item": "gtceu:mv_sensor"
+    },
+    "P": {
+      "item": "gtceu:aluminium_plate"
+    },
+    "H": {
+      "item": "gtceu:mv_machine_hull"
+    },
+    "C": {
+      "tag": "gtceu:circuits/mv"
+    },
+    "F": {
+      "item": "gtceu:mv_input_hatch"
+    }
+  },
+  "result": {
+    "item": "gtibdcrops:mv_crop_manager"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RSR",
+    "PHP",
+    "CFC"
+  ],
+  "key": {
+    "R": {
+      "item": "gtceu:iv_robot_arm"
+    },
+    "S": {
+      "item": "gtceu:iv_sensor"
+    },
+    "P": {
+      "item": "gtceu:tungsten_steel_plate"
+    },
+    "H": {
+      "item": "gtceu:iv_machine_hull"
+    },
+    "C": {
+      "tag": "gtceu:circuits/iv"
+    },
+    "F": {
+      "item": "gtceu:iv_input_hatch"
+    }
+  },
+  "result": {
+    "item": "gtibdcrops:iv_crop_manager"
+  }
+}

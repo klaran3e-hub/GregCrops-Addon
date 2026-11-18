@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RSR",
+    "PHP",
+    "CFC"
+  ],
+  "key": {
+    "R": {
+      "item": "gtceu:uv_robot_arm"
+    },
+    "S": {
+      "item": "gtceu:uv_sensor"
+    },
+    "P": {
+      "item": "gtceu:osmium_plate"
+    },
+    "H": {
+      "item": "gtceu:uv_machine_hull"
+    },
+    "C": {
+      "tag": "gtceu:circuits/uv"
+    },
+    "F": {
+      "item": "gtceu:uv_input_hatch"
+    }
+  },
+  "result": {
+    "item": "gtibdcrops:uv_crop_manager"
+  }
+}

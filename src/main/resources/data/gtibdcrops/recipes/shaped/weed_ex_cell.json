@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "R",
+    "G",
+    "C"
+  ],
+  "key": {
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "G": {
+      "item": "gtibdcrops:grin_powder"
+    },
+    "C": {
+      "item": "gtceu:fluid_cell"
+    }
+  },
+  "result": {
+    "item": "gtibdcrops:weed_ex_cell"
+  },
+  "show_notification": true
+}

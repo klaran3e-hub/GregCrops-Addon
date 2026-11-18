@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "gtibdcrops:block/crop_manager/iv"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "block/crop",
+  "textures": {
+    "crop": "gtibdcrops:blocks/crop/reed_0"
+  },
+  "render_type": "minecraft:cutout"
+}

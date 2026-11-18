@@ -1,0 +1,32 @@
+{
+  "type": "gtceu:extractor",
+  "duration": 128,
+  "inputs": {
+    "item": [
+      {
+        "content": {
+          "item": "gtibdcrops:crop_drop_oil_berry"
+        }
+      }
+    ]
+  },
+  "outputs": {
+    "fluid": [
+      {
+        "content": {
+          "amount": 100,
+          "value": {
+            "fluid": "gtceu:oil"
+          }
+        }
+      }
+    ]
+  },
+  "tickInputs": {
+    "eu": [
+      {
+        "content": 4
+      }
+    ]
+  }
+}

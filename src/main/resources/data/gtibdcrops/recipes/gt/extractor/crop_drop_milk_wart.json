@@ -1,0 +1,32 @@
+{
+  "type": "gtceu:extractor",
+  "duration": 128,
+  "inputs": {
+    "item": [
+      {
+        "content": {
+          "item": "gtibdcrops:crop_drop_milk_wart"
+        }
+      }
+    ]
+  },
+  "outputs": {
+    "fluid": [
+      {
+        "content": {
+          "amount": 150,
+          "value": {
+            "fluid": "minecraft:milk"
+          }
+        }
+      }
+    ]
+  },
+  "tickInputs": {
+    "eu": [
+      {
+        "content": 4
+      }
+    ]
+  }
+}

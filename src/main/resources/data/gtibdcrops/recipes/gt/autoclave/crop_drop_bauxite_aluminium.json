@@ -1,0 +1,43 @@
+{
+  "type": "gtceu:autoclave",
+  "duration": 3328,
+  "inputs": {
+    "item": [
+      {
+        "content": {
+          "type": "gtceu:sized",
+          "count": 16,
+          "ingredient": {
+            "item": "gtibdcrops:crop_drop_bauxite"
+          }
+        }
+      }
+    ],
+    "fluid": [
+      {
+        "content": {
+          "amount": 3,
+          "value": {
+            "fluid": "gtceu:uu_matter"
+          }
+        }
+      }
+    ]
+  },
+  "outputs": {
+    "item": [
+      {
+        "content": {
+          "item": "gtceu:purified_aluminium_ore"
+        }
+      }
+    ]
+  },
+  "tickInputs": {
+    "eu": [
+      {
+        "content": 384
+      }
+    ]
+  }
+}

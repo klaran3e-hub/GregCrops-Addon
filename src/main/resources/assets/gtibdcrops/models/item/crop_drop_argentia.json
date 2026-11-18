@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/501"
+  }
+}

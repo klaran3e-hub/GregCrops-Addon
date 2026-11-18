@@ -1,0 +1,33 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "gtibdcrops:block/crop/crop"
+      }
+    },
+    {
+      "when": {
+        "age": "1"
+      },
+      "apply": {
+        "model": "gtibdcrops:block/crop/gt5_micadia_1"
+      }
+    },
+    {
+      "when": {
+        "age": "2"
+      },
+      "apply": {
+        "model": "gtibdcrops:block/crop/gt5_micadia_2"
+      }
+    },
+    {
+      "when": {
+        "age": "3|4|5|6|7"
+      },
+      "apply": {
+        "model": "gtibdcrops:block/crop/gt5_micadia_3"
+      }
+    }
+  ]
+}

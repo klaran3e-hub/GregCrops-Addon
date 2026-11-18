@@ -1,0 +1,7 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "gtibdcrops:blocks/crop/spruce_sapling_3"
+  },
+  "render_type": "minecraft:cutout"
+}

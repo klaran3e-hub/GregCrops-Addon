@@ -1,0 +1,1840 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/acacia_sapling_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/acacia_sapling_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/acacia_sapling_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/acacia_sapling_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/acacia_sapling_4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/aurelia_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/aurelia_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/aurelia_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/aurelia_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/aurelia_4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/beetroots_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/beetroots_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/beetroots_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/beetroots_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/birch_sapling_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/birch_sapling_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/birch_sapling_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/birch_sapling_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/birch_sapling_4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/blackthorn_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/blackthorn_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/blackthorn_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/blackthorn_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/brown_mushroom_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/brown_mushroom_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/brown_mushroom_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/carrots_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/carrots_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/carrots_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/carrots_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/cocoa_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/cocoa_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/cocoa_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/cocoa_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/coffee_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/coffee_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/coffee_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/coffee_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/coffee_4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/cyazint_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/cyazint_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/cyazint_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/cyazint_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/cyprium_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/cyprium_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/cyprium_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/cyprium_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/dandelion_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/dandelion_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/dandelion_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/dandelion_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/dark_oak_sapling_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/dark_oak_sapling_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/dark_oak_sapling_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/dark_oak_sapling_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/dark_oak_sapling_4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/eating_plant_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/eating_plant_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/eating_plant_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/eating_plant_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/eating_plant_4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/eating_plant_5"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/ferru_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/ferru_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/ferru_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/ferru_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/flax_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/flax_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/flax_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/flax_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/hops_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/hops_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/hops_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/hops_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/hops_4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/hops_5"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/hops_6"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/infested_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/infested_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/infested_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/infested_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/infested_4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/jungle_sapling_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/jungle_sapling_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/jungle_sapling_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/jungle_sapling_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/jungle_sapling_4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/melon_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/melon_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/melon_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/melon_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/nether_wart_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/nether_wart_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/nether_wart_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/oak_sapling_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/oak_sapling_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/oak_sapling_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/oak_sapling_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/oak_sapling_4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/plumbiscus_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/plumbiscus_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/plumbiscus_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/plumbiscus_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/poppy_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/poppy_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/poppy_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/poppy_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/potato_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/potato_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/potato_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/potato_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/pumpkin_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/pumpkin_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/pumpkin_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/pumpkin_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/red_mushroom_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/red_mushroom_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/red_mushroom_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/red_wheat_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/red_wheat_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/red_wheat_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/red_wheat_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/red_wheat_4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/red_wheat_5"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/red_wheat_6"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/reed_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/reed_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/reed_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/reed_33"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/shining_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/shining_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/shining_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/shining_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/shining_4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/spruce_sapling_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/spruce_sapling_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/spruce_sapling_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/spruce_sapling_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/spruce_sapling_4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/stagnium_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/stagnium_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/stagnium_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/stagnium_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/stick"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/stick2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/sticky_reed_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/sticky_reed_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/sticky_reed_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/sticky_reed_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/stick_upgraded"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/terra_wart_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/terra_wart_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/terra_wart_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/tulip_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/tulip_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/tulip_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/tulip_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/venomilia_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/venomilia_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/venomilia_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/venomilia_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/venomilia_4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/venomilia_5"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/weed_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/weed_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/weed_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/weed_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/weed_4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/wheat_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/wheat_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/wheat_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/wheat_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/wheat_4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/wheat_5"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/wheat_6"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/crop/wheat_7"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:blocks/fluid/weed_ex_still"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/goodgenerator/blocks/crops/saltroot.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/goodgenerator/blocks/crops/saltroot.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/goodgenerator/blocks/crops/saltroot.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/goodgenerator/items/saltyroot"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/500"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/501"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/502"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/503"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/504"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/505"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/510"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/511"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/512"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/513"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/520"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/521"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/522"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/523"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/524"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/526"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/527"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/528"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/529"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/530"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/531"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/532"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/533"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/534"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/535"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/538"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/540"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/550"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/551"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/552"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/553"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/554"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/555"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/556"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/gregtech/items/gt.metaitem.02/557"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.argentia.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.argentia.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.argentia.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.argentia.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.aurelia.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.aurelia.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.bauxia.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.bauxia.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.bauxia.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.blazereed.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.blazereed.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.blazereed.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.blazereed.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.bobsyeruncleranks.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.bobsyeruncleranks.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.bobsyeruncleranks.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.bobsyeruncleranks.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.brown_mushrooms.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.brown_mushrooms.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.brown_mushrooms.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.chilly.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.chilly.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.chilly.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.chilly.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.coppon.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.coppon.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.coppon.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.corium.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.corium.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.corium.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.corium.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.corpseplant.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.corpseplant.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.corpseplant.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.corpseplant.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.creeperweed.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.creeperweed.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.creeperweed.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.creeperweed.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.cucumber.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.cucumber.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.cucumber.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.cucumber.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.diareed.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.diareed.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.diareed.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.diareed.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.eggplant.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.eggplant.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.eggplant.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.enderbloom.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.enderbloom.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.enderbloom.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.enderbloom.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.evil_ore.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.evil_ore.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.evil_ore.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.evil_ore.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.ferru.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.ferru.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.fertilia.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.fertilia.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.fertilia.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.fertilia.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.flax.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.flax.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.flax.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.flax.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.galvania.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.galvania.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.galvania.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.glowheat.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.glowheat.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.glowheat.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.glowheat.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.glowheat.5"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.glowheat.6"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.glowheat.7"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.god_of_thunder.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.god_of_thunder.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.god_of_thunder.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.god_of_thunder.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.grape.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.grape.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.grape.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.grape.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.indigo.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.indigo.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.indigo.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.indigo.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.lazulia.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.lazulia.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.lazulia.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.lazulia.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.lemon.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.lemon.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.lemon.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.lemon.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.liveroots.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.liveroots.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.liveroots.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.liveroots.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.meatrose.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.meatrose.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.meatrose.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.meatrose.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.micadia.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.micadia.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.micadia.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.milkwart.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.milkwart.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.milkwart.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.nickelback.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.nickelback.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.nickelback.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.oilberries.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.oilberries.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.oilberries.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.oilberries.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.olivia.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.olivia.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.olivia.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.olivia.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.onion.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.onion.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.onion.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.onion.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.platina.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.platina.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.platina.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.platina.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.plumbilia.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.plumbilia.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.plumbilia.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.plumbilia.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.pyrolusium.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.pyrolusium.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.pyrolusium.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.quantaria.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.quantaria.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.quantaria.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.quantaria.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.rape.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.rape.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.rape.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.rape.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.reactoria.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.reactoria.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.reactoria.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.reactoria.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.red_mushrooms.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.red_mushrooms.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.red_mushrooms.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.sapphirum.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.sapphirum.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.sapphirum.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.sapphirum.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.scheelinium.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.scheelinium.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.scheelinium.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.slimeplant.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.slimeplant.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.slimeplant.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.slimeplant.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.spidernip.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.spidernip.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.spidernip.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.spidernip.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.stargatium.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.stargatium.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.stargatium.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.stargatium.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.starwart.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.starwart.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.starwart.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.starwart.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.steeleafranks.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.steeleafranks.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.steeleafranks.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.steeleafranks.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.tea.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.tea.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.tea.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.tea.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.tearstalks.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.tearstalks.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.tearstalks.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.tearstalks.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.tine.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.tine.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.tine.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.titania.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.titania.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.titania.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.tomato.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.tomato.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.tomato.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.tomato.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.transformium.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.transformium.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.transformium.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.transformium.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.trollplant.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.trollplant.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.trollplant.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.trollplant.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.trollplant.5"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.withereed.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.withereed.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.withereed.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.withereed.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.zomplant.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.zomplant.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.zomplant.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/ic2/blocks/crop/blockcrop.zomplant.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/miscutils/blocks/crop/blockcrop.hemp.1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/miscutils/blocks/crop/blockcrop.hemp.2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/miscutils/blocks/crop/blockcrop.hemp.3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/miscutils/blocks/crop/blockcrop.hemp.4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/miscutils/blocks/crop/blockcrop.hemp.5"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:gt5/stevescarts/items/crop_exotic_seeds_icon"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:items/brewing/mug_coffee"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:items/brewing/mug_cold_coffee"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:items/brewing/mug_dark_coffee"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:items/brewing/mug_empty"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:items/bucket/weed_ex"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:items/cell/water_cell"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:items/crafting/scrap"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:items/crop/coffee_beans"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:items/crop/coffee_powder"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:items/crop/cropnalyzer"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:items/crop/crop_invalid"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:items/crop/crop_seed_bag"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:items/crop/crop_stick"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:items/crop/crop_unknown"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:items/crop/grin_powder"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:items/crop/hops"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:items/crop/hydration_cell"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:items/crop/terra_wart"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:items/crop/weed"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:items/crop/weeding_trowel"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:items/crop/weed_ex"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "gtibdcrops:items/tool/bronze_hoe"
+    }
+  ]
+}

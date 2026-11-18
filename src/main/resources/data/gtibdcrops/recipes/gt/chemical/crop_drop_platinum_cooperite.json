@@ -1,0 +1,52 @@
+{
+  "type": "gtceu:chemical_reactor",
+  "duration": 96,
+  "inputs": {
+    "item": [
+      {
+        "content": {
+          "type": "gtceu:sized",
+          "count": 9,
+          "ingredient": {
+            "item": "gtibdcrops:crop_drop_platinum"
+          }
+        }
+      },
+      {
+        "content": {
+          "item": "gtceu:crushed_cooperite_ore"
+        }
+      }
+    ],
+    "fluid": [
+      {
+        "content": {
+          "amount": 1000,
+          "value": {
+            "fluid": "minecraft:water"
+          }
+        }
+      }
+    ]
+  },
+  "outputs": {
+    "item": [
+      {
+        "content": {
+          "type": "gtceu:sized",
+          "count": 4,
+          "ingredient": {
+            "item": "gtceu:purified_cooperite_ore"
+          }
+        }
+      }
+    ]
+  },
+  "tickInputs": {
+    "eu": [
+      {
+        "content": 24
+      }
+    ]
+  }
+}

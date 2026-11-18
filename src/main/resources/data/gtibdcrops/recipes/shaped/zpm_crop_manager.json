@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RSR",
+    "PHP",
+    "CFC"
+  ],
+  "key": {
+    "R": {
+      "item": "gtceu:zpm_robot_arm"
+    },
+    "S": {
+      "item": "gtceu:zpm_sensor"
+    },
+    "P": {
+      "item": "gtceu:iridium_plate"
+    },
+    "H": {
+      "item": "gtceu:zpm_machine_hull"
+    },
+    "C": {
+      "tag": "gtceu:circuits/zpm"
+    },
+    "F": {
+      "item": "gtceu:zpm_input_hatch"
+    }
+  },
+  "result": {
+    "item": "gtibdcrops:zpm_crop_manager"
+  }
+}

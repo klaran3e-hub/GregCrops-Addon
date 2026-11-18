@@ -1,0 +1,7 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "gtibdcrops:blocks/crop/acacia_sapling_0"
+  },
+  "render_type": "minecraft:cutout"
+}

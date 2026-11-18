@@ -1,0 +1,7 @@
+.gradle/
+build/
+run/
+.dev/
+dist/
+dependencies/
+reference/

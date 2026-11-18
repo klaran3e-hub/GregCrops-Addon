@@ -1,0 +1,41 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "gtibdcrops:block/crop/crop"
+      }
+    },
+    {
+      "when": {
+        "age": "1"
+      },
+      "apply": {
+        "model": "gtibdcrops:block/crop/gt5_god_of_thunder_1"
+      }
+    },
+    {
+      "when": {
+        "age": "2"
+      },
+      "apply": {
+        "model": "gtibdcrops:block/crop/gt5_god_of_thunder_2"
+      }
+    },
+    {
+      "when": {
+        "age": "3"
+      },
+      "apply": {
+        "model": "gtibdcrops:block/crop/gt5_god_of_thunder_3"
+      }
+    },
+    {
+      "when": {
+        "age": "4|5|6|7"
+      },
+      "apply": {
+        "model": "gtibdcrops:block/crop/gt5_god_of_thunder_4"
+      }
+    }
+  ]
+}

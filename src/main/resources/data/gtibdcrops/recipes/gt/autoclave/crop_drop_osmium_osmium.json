@@ -1,0 +1,43 @@
+{
+  "type": "gtceu:autoclave",
+  "duration": 24320,
+  "inputs": {
+    "item": [
+      {
+        "content": {
+          "type": "gtceu:sized",
+          "count": 16,
+          "ingredient": {
+            "item": "gtibdcrops:crop_drop_osmium"
+          }
+        }
+      }
+    ],
+    "fluid": [
+      {
+        "content": {
+          "amount": 19,
+          "value": {
+            "fluid": "gtceu:uu_matter"
+          }
+        }
+      }
+    ]
+  },
+  "outputs": {
+    "item": [
+      {
+        "content": {
+          "item": "gtceu:osmium_dust"
+        }
+      }
+    ]
+  },
+  "tickInputs": {
+    "eu": [
+      {
+        "content": 384
+      }
+    ]
+  }
+}

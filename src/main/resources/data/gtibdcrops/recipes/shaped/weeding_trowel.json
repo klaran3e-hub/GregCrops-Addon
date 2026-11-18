@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "I I",
+    " I ",
+    "RIR"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "R": {
+      "item": "gtceu:rubber_plate"
+    }
+  },
+  "result": {
+    "item": "gtibdcrops:weeding_trowel"
+  }
+}

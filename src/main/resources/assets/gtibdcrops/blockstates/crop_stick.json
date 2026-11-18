@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "crossing_base=false": {
+      "model": "gtibdcrops:block/crop/crop"
+    },
+    "crossing_base=true": {
+      "model": "gtibdcrops:block/crop/stick_upgraded"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "cc ",
+    "RGR",
+    "RCR"
+  ],
+  "key": {
+    "c": {
+      "item": "gtceu:copper_single_cable"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "C": {
+      "tag": "gtceu:circuits/lv"
+    }
+  },
+  "result": {
+    "item": "gtibdcrops:crop_analyzer"
+  }
+}

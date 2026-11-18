@@ -1,0 +1,6 @@
+{
+  "parent": "gtibdcrops:item/default",
+  "textures": {
+    "layer0": "gtibdcrops:items/brewing/mug_dark_coffee"
+  }
+}

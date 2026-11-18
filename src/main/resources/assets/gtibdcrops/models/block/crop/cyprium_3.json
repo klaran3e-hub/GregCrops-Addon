@@ -1,0 +1,7 @@
+{
+  "parent": "block/crop",
+  "textures": {
+    "crop": "gtibdcrops:blocks/crop/cyprium_3"
+  },
+  "render_type": "minecraft:cutout"
+}

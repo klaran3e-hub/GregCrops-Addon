@@ -1,0 +1,7 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "gtibdcrops:blocks/crop/dark_oak_sapling_2"
+  },
+  "render_type": "minecraft:cutout"
+}

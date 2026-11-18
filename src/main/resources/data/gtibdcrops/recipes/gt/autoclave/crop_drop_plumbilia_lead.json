@@ -1,0 +1,43 @@
+{
+  "type": "gtceu:autoclave",
+  "duration": 26496,
+  "inputs": {
+    "item": [
+      {
+        "content": {
+          "type": "gtceu:sized",
+          "count": 16,
+          "ingredient": {
+            "item": "gtibdcrops:crop_drop_plumbilia"
+          }
+        }
+      }
+    ],
+    "fluid": [
+      {
+        "content": {
+          "amount": 21,
+          "value": {
+            "fluid": "gtceu:uu_matter"
+          }
+        }
+      }
+    ]
+  },
+  "outputs": {
+    "item": [
+      {
+        "content": {
+          "item": "gtceu:purified_lead_ore"
+        }
+      }
+    ]
+  },
+  "tickInputs": {
+    "eu": [
+      {
+        "content": 384
+      }
+    ]
+  }
+}

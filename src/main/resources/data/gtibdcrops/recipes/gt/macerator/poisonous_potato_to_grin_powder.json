@@ -1,0 +1,29 @@
+{
+  "type": "gtceu:macerator",
+  "duration": 300,
+  "inputs": {
+    "item": [
+      {
+        "content": {
+          "item": "minecraft:poisonous_potato"
+        }
+      }
+    ]
+  },
+  "outputs": {
+    "item": [
+      {
+        "content": {
+          "item": "gtibdcrops:grin_powder"
+        }
+      }
+    ]
+  },
+  "tickInputs": {
+    "eu": [
+      {
+        "content": 2
+      }
+    ]
+  }
+}

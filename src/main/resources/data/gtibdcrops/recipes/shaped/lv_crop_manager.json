@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RSR",
+    "PHP",
+    "CFC"
+  ],
+  "key": {
+    "R": {
+      "item": "gtceu:lv_robot_arm"
+    },
+    "S": {
+      "item": "gtceu:lv_sensor"
+    },
+    "P": {
+      "item": "gtceu:steel_plate"
+    },
+    "H": {
+      "item": "gtceu:lv_machine_hull"
+    },
+    "C": {
+      "tag": "gtceu:circuits/lv"
+    },
+    "F": {
+      "item": "gtceu:lv_input_hatch"
+    }
+  },
+  "result": {
+    "item": "gtibdcrops:lv_crop_manager"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "type": "gtceu:macerator",
+  "duration": 300,
+  "inputs": {
+    "item": [
+      {
+        "content": {
+          "item": "minecraft:spider_eye"
+        }
+      }
+    ]
+  },
+  "outputs": {
+    "item": [
+      {
+        "content": {
+          "type": "gtceu:sized",
+          "count": 2,
+          "ingredient": {
+            "item": "gtibdcrops:grin_powder"
+          }
+        }
+      }
+    ]
+  },
+  "tickInputs": {
+    "eu": [
+      {
+        "content": 2
+      }
+    ]
+  }
+}

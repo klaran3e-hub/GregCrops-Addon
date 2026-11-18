@@ -1,0 +1,29 @@
+{
+  "type": "gtceu:extractor",
+  "duration": 300,
+  "inputs": {
+    "item": [
+      {
+        "content": {
+          "item": "gtibdcrops:water_cell"
+        }
+      }
+    ]
+  },
+  "outputs": {
+    "item": [
+      {
+        "content": {
+          "item": "gtibdcrops:hydration_cell"
+        }
+      }
+    ]
+  },
+  "tickInputs": {
+    "eu": [
+      {
+        "content": 2
+      }
+    ]
+  }
+}

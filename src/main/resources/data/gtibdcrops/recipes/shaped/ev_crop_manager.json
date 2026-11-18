@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RSR",
+    "PHP",
+    "CFC"
+  ],
+  "key": {
+    "R": {
+      "item": "gtceu:ev_robot_arm"
+    },
+    "S": {
+      "item": "gtceu:ev_sensor"
+    },
+    "P": {
+      "item": "gtceu:titanium_plate"
+    },
+    "H": {
+      "item": "gtceu:ev_machine_hull"
+    },
+    "C": {
+      "tag": "gtceu:circuits/ev"
+    },
+    "F": {
+      "item": "gtceu:ev_input_hatch"
+    }
+  },
+  "result": {
+    "item": "gtibdcrops:ev_crop_manager"
+  }
+}

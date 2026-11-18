@@ -1,0 +1,4 @@
+{
+  "parent": "minecraft:block/nether_wart_stage1",
+  "render_type": "minecraft:cutout"
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "gtibdcrops:block/crop/growth/cross_653",
+  "textures": {
+    "cross": "minecraft:block/dandelion"
+  },
+  "render_type": "minecraft:cutout"
+}

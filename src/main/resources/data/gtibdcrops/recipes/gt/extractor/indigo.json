@@ -1,0 +1,32 @@
+{
+  "type": "gtceu:extractor",
+  "duration": 128,
+  "inputs": {
+    "item": [
+      {
+        "content": {
+          "item": "gtibdcrops:crop_drop_indigo"
+        }
+      }
+    ]
+  },
+  "outputs": {
+    "fluid": [
+      {
+        "content": {
+          "amount": 144,
+          "value": {
+            "fluid": "gtceu:blue_dye"
+          }
+        }
+      }
+    ]
+  },
+  "tickInputs": {
+    "eu": [
+      {
+        "content": 4
+      }
+    ]
+  }
+}

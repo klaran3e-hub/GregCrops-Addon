@@ -1,0 +1,73 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "gtibdcrops:block/crop/crop"
+      }
+    },
+    {
+      "when": {
+        "age": "0"
+      },
+      "apply": {
+        "model": "gtibdcrops:block/crop/brown_mushroom_growing_0"
+      }
+    },
+    {
+      "when": {
+        "age": "1"
+      },
+      "apply": {
+        "model": "gtibdcrops:block/crop/brown_mushroom_growing_1"
+      }
+    },
+    {
+      "when": {
+        "age": "2"
+      },
+      "apply": {
+        "model": "gtibdcrops:block/crop/brown_mushroom_native_brown_mushroom"
+      }
+    },
+    {
+      "when": {
+        "age": "3"
+      },
+      "apply": {
+        "model": "gtibdcrops:block/crop/brown_mushroom_native_brown_mushroom"
+      }
+    },
+    {
+      "when": {
+        "age": "4"
+      },
+      "apply": {
+        "model": "gtibdcrops:block/crop/brown_mushroom_native_brown_mushroom"
+      }
+    },
+    {
+      "when": {
+        "age": "5"
+      },
+      "apply": {
+        "model": "gtibdcrops:block/crop/brown_mushroom_native_brown_mushroom"
+      }
+    },
+    {
+      "when": {
+        "age": "6"
+      },
+      "apply": {
+        "model": "gtibdcrops:block/crop/brown_mushroom_native_brown_mushroom"
+      }
+    },
+    {
+      "when": {
+        "age": "7"
+      },
+      "apply": {
+        "model": "gtibdcrops:block/crop/brown_mushroom_native_brown_mushroom"
+      }
+    }
+  ]
+}

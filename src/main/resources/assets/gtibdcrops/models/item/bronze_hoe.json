@@ -1,0 +1,6 @@
+{
+  "parent": "gtibdcrops:item/tool/default",
+  "textures": {
+    "layer0": "gtibdcrops:items/tool/bronze_hoe"
+  }
+}

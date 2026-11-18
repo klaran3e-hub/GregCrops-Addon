@@ -1,0 +1,138 @@
+package gtibd.crops.crop;
+
+import gtibd.crops.crop.ic2.CropBaseMetalCommon;
+import gtibd.crops.crop.ic2.CropBaseMetalUncommon;
+import gtibd.crops.crop.ic2.CropBaseMushroom;
+import gtibd.crops.crop.ic2.CropBaseSapling;
+import gtibd.crops.crop.ic2.CropBeetroots;
+import gtibd.crops.crop.ic2.CropCarrots;
+import gtibd.crops.crop.ic2.CropCocoa;
+import gtibd.crops.crop.ic2.CropCoffee;
+import gtibd.crops.crop.ic2.CropColorFlower;
+import gtibd.crops.crop.ic2.CropEating;
+import gtibd.crops.crop.ic2.CropFlax;
+import gtibd.crops.crop.ic2.CropHops;
+import gtibd.crops.crop.ic2.CropMelon;
+import gtibd.crops.crop.ic2.CropNetherWart;
+import gtibd.crops.crop.ic2.CropPotato;
+import gtibd.crops.crop.ic2.CropPumpkin;
+import gtibd.crops.crop.ic2.CropRedWheat;
+import gtibd.crops.crop.ic2.CropReed;
+import gtibd.crops.crop.ic2.CropStickyReed;
+import gtibd.crops.crop.ic2.CropTerraWart;
+import gtibd.crops.crop.ic2.CropVenomilia;
+import gtibd.crops.crop.ic2.CropWeed;
+import gtibd.crops.crop.ic2.CropWheat;
+import java.util.Arrays;
+import net.minecraft.tags.BlockTags;
+import net.minecraft.world.item.DyeColor;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.level.block.Blocks;
+
+/** Crop registration order and vanilla seed values from IC2 2.9.40. */
+public final class Ic2Crops {
+    public static final CropCard WEED = new CropWeed(Ic2CropType.weed);
+
+    private Ic2Crops() {}
+
+    public static void register() {
+        CropCard cropWheat = new CropWheat(Ic2CropType.wheat);
+        CropCard cropPumpkin = new CropPumpkin(Ic2CropType.pumpkin);
+        CropCard cropMelon = new CropMelon(Ic2CropType.melon);
+        CropCard cropYellowFlower = new CropColorFlower(Ic2CropType.dandelion, new String[]{"Yellow", "Flower"}, DyeColor.YELLOW);
+        CropCard cropRedFlower = new CropColorFlower(Ic2CropType.poppy, new String[]{"Red", "Flower", "Rose"}, DyeColor.RED);
+        CropCard cropBlackFlower = new CropColorFlower(Ic2CropType.blackthorn, new String[]{"Black", "Flower", "Rose"}, DyeColor.BLACK);
+        CropCard cropPurpleFlower = new CropColorFlower(Ic2CropType.tulip, new String[]{"Purple", "Flower", "Tulip"}, DyeColor.PURPLE);
+        CropCard cropBlueFlower = new CropColorFlower(Ic2CropType.cyazint, new String[]{"Blue", "Flower"}, DyeColor.CYAN);
+        CropCard cropVenomilia = new CropVenomilia(Ic2CropType.venomilia);
+        CropCard cropReed = new CropReed(Ic2CropType.reed);
+        CropCard cropStickyReed = new CropStickyReed(Ic2CropType.stickyReed);
+        CropCard cropCocoa = new CropCocoa(Ic2CropType.cocoa);
+        CropCard cropFlax = new CropFlax(Ic2CropType.flax);
+        CropCard cropRedMushroom = new CropBaseMushroom(Ic2CropType.redMushroom, new String[]{"Red", "Food", "Mushroom"}, new ItemStack(Blocks.RED_MUSHROOM));
+        CropCard cropBrownMushroom = new CropBaseMushroom(Ic2CropType.brownMushroom, new String[]{"Brown", "Food", "Mushroom"}, new ItemStack(Blocks.BROWN_MUSHROOM));
+        CropCard cropNetherWart = new CropNetherWart(Ic2CropType.netherWart);
+        CropCard cropTerraWart = new CropTerraWart(Ic2CropType.terraWart);
+        CropCard cropOakSapling = new CropBaseSapling(Ic2CropType.oakSapling, "acorns", new ItemStack(Blocks.OAK_LOG), new ItemStack(Blocks.OAK_SAPLING));
+        CropCard cropSpruceSapling = new CropBaseSapling(Ic2CropType.spruceSapling, "pine_cones", new ItemStack(Blocks.SPRUCE_LOG), new ItemStack(Blocks.SPRUCE_SAPLING));
+        CropCard cropBirchSapling = new CropBaseSapling(Ic2CropType.birchSapling, "catkins", new ItemStack(Blocks.BIRCH_LOG), new ItemStack(Blocks.BIRCH_SAPLING));
+        CropCard cropJungleSapling = new CropBaseSapling(Ic2CropType.jungleSapling, "seedling", new ItemStack(Blocks.JUNGLE_LOG), new ItemStack(Blocks.JUNGLE_SAPLING));
+        CropCard cropAcaciaSapling = new CropBaseSapling(Ic2CropType.acaciaSapling, "seedling", new ItemStack(Blocks.ACACIA_LOG), new ItemStack(Blocks.ACACIA_SAPLING));
+        CropCard cropDarkOakSapling = new CropBaseSapling(Ic2CropType.darkOakSapling, "acorns", new ItemStack(Blocks.DARK_OAK_LOG), new ItemStack(Blocks.DARK_OAK_SAPLING));
+        CropCard cropFerru = new CropBaseMetalCommon(Ic2CropType.ferru, new String[]{"Gray", "Leaves", "Metal"}, Arrays.asList(BlockTags.IRON_ORES, CropContent.blockTag("storage_blocks/iron")), CropContent.gtItem("small_iron_dust"));
+        CropCard cropCyprium = new CropBaseMetalCommon(Ic2CropType.cyprium, new String[]{"Orange", "Leaves", "Metal"}, Arrays.asList(BlockTags.COPPER_ORES, CropContent.blockTag("storage_blocks/copper")), CropContent.gtItem("small_copper_dust"));
+        CropCard cropStagnium = new CropBaseMetalCommon(Ic2CropType.stagnium, new String[]{"Shiny", "Leaves", "Metal"}, Arrays.asList(CropContent.blockTag("ores/tin"), CropContent.blockTag("storage_blocks/tin")), CropContent.gtItem("small_tin_dust"));
+        CropCard cropPlumbiscus = new CropBaseMetalCommon(Ic2CropType.plumbiscus, new String[]{"Dense", "Leaves", "Metal"}, Arrays.asList(CropContent.blockTag("ores/lead"), CropContent.blockTag("storage_blocks/lead")), CropContent.gtItem("small_lead_dust"));
+        CropCard cropAurelia = new CropBaseMetalUncommon(Ic2CropType.aurelia, new String[]{"Gold", "Leaves", "Metal"}, Arrays.asList(BlockTags.GOLD_ORES, CropContent.blockTag("storage_blocks/gold")), CropContent.gtItem("small_gold_dust"));
+        CropCard cropShining = new CropBaseMetalUncommon(Ic2CropType.shining, new String[]{"Silver", "Leaves", "Metal"}, Arrays.asList(CropContent.blockTag("ores/silver"), CropContent.blockTag("storage_blocks/silver")), CropContent.gtItem("small_silver_dust"));
+        CropCard cropRedWheat = new CropRedWheat(Ic2CropType.redWheat);
+        CropCard cropCoffee = new CropCoffee(Ic2CropType.coffee);
+        CropCard cropHops = new CropHops(Ic2CropType.hops);
+        CropCard cropCarrots = new CropCarrots(Ic2CropType.carrots);
+        CropCard cropPotato = new CropPotato(Ic2CropType.potato);
+        CropCard cropEatingPlant = new CropEating(Ic2CropType.eatingPlant);
+        CropCard cropBeetroots = new CropBeetroots(Ic2CropType.beetroots);
+
+        CropCards.register(WEED);
+        CropCards.register(cropWheat);
+        CropCards.register(cropPumpkin);
+        CropCards.register(cropMelon);
+        CropCards.register(cropYellowFlower);
+        CropCards.register(cropRedFlower);
+        CropCards.register(cropBlackFlower);
+        CropCards.register(cropPurpleFlower);
+        CropCards.register(cropBlueFlower);
+        CropCards.register(cropVenomilia);
+        CropCards.register(cropReed);
+        CropCards.register(cropStickyReed);
+        CropCards.register(cropCocoa);
+        CropCards.register(cropFlax);
+        CropCards.register(cropFerru);
+        CropCards.register(cropAurelia);
+        CropCards.register(cropRedWheat);
+        CropCards.register(cropNetherWart);
+        CropCards.register(cropTerraWart);
+        CropCards.register(cropCoffee);
+        CropCards.register(cropHops);
+        CropCards.register(cropCarrots);
+        CropCards.register(cropPotato);
+        CropCards.register(cropRedMushroom);
+        CropCards.register(cropBrownMushroom);
+        CropCards.register(cropEatingPlant);
+        CropCards.register(cropCyprium);
+        CropCards.register(cropStagnium);
+        CropCards.register(cropPlumbiscus);
+        CropCards.register(cropShining);
+        CropCards.register(cropBeetroots);
+        CropCards.register(cropOakSapling);
+        CropCards.register(cropSpruceSapling);
+        CropCards.register(cropBirchSapling);
+        CropCards.register(cropJungleSapling);
+        CropCards.register(cropAcaciaSapling);
+        CropCards.register(cropDarkOakSapling);
+
+        CropCards.registerBaseSeed(Items.WHEAT_SEEDS, cropWheat, 0, 1, 1, 1);
+        CropCards.registerBaseSeed(Items.PUMPKIN_SEEDS, cropPumpkin, 0, 1, 1, 1);
+        CropCards.registerBaseSeed(Items.MELON_SEEDS, cropMelon, 0, 1, 1, 1);
+        CropCards.registerBaseSeed(Items.NETHER_WART, cropNetherWart, 0, 1, 1, 1);
+        CropCards.registerBaseSeed(CropContent.TERRA_WART.get(), cropTerraWart, 0, 1, 1, 1);
+        CropCards.registerBaseSeed(CropContent.COFFEE_BEANS.get(), cropCoffee, 0, 1, 1, 1);
+        CropCards.registerBaseSeed(Items.SUGAR_CANE, cropReed, 0, 3, 0, 2);
+        CropCards.registerBaseSeed(Items.COCOA_BEANS, cropCocoa, 0, 0, 0, 0);
+        CropCards.registerBaseSeed(Items.POPPY, cropRedFlower, 3, 1, 1, 1);
+        CropCards.registerBaseSeed(Items.DANDELION, cropYellowFlower, 3, 1, 1, 1);
+        CropCards.registerBaseSeed(Items.CARROT, cropCarrots, 0, 1, 1, 1);
+        CropCards.registerBaseSeed(Items.POTATO, cropPotato, 0, 1, 1, 1);
+        CropCards.registerBaseSeed(Blocks.BROWN_MUSHROOM.asItem(), cropBrownMushroom, 0, 1, 1, 1);
+        CropCards.registerBaseSeed(Blocks.RED_MUSHROOM.asItem(), cropRedMushroom, 0, 1, 1, 1);
+        CropCards.registerBaseSeed(Blocks.CACTUS.asItem(), cropEatingPlant, 0, 1, 1, 1);
+        CropCards.registerBaseSeed(Items.BEETROOT_SEEDS, cropBeetroots, 0, 1, 1, 1);
+        CropCards.registerBaseSeed(Blocks.OAK_SAPLING.asItem(), cropOakSapling, 0, 1, 1, 1);
+        CropCards.registerBaseSeed(Blocks.SPRUCE_SAPLING.asItem(), cropSpruceSapling, 0, 1, 1, 1);
+        CropCards.registerBaseSeed(Blocks.BIRCH_SAPLING.asItem(), cropBirchSapling, 0, 1, 1, 1);
+        CropCards.registerBaseSeed(Blocks.JUNGLE_SAPLING.asItem(), cropJungleSapling, 0, 1, 1, 1);
+        CropCards.registerBaseSeed(Blocks.ACACIA_SAPLING.asItem(), cropAcaciaSapling, 0, 1, 1, 1);
+        CropCards.registerBaseSeed(Blocks.DARK_OAK_SAPLING.asItem(), cropDarkOakSapling, 0, 1, 1, 1);
+    }
+}

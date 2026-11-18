@@ -1,0 +1,7 @@
+{
+  "parent": "block/crop",
+  "textures": {
+    "crop": "gtibdcrops:blocks/crop/sticky_reed_3"
+  },
+  "render_type": "minecraft:cutout"
+}

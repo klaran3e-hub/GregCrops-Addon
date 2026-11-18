@@ -1,0 +1,7 @@
+{
+  "parent": "block/crop",
+  "textures": {
+    "crop": "gtibdcrops:blocks/crop/stick_upgraded"
+  },
+  "render_type": "minecraft:cutout"
+}

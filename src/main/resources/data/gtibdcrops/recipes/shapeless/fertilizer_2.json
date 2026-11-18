@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "gtibdcrops:scrap"
+    },
+    {
+      "item": "gtibdcrops:scrap"
+    },
+    {
+      "item": "gtceu:fertilizer"
+    }
+  ],
+  "result": {
+    "item": "gtceu:fertilizer",
+    "count": 2
+  }
+}

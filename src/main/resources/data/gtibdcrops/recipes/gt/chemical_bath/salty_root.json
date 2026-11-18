@@ -1,0 +1,52 @@
+{
+  "type": "gtceu:chemical_bath",
+  "duration": 100,
+  "inputs": {
+    "item": [
+      {
+        "content": {
+          "item": "gtibdcrops:salty_root"
+        }
+      }
+    ],
+    "fluid": [
+      {
+        "content": {
+          "amount": 100,
+          "value": {
+            "fluid": "minecraft:water"
+          }
+        }
+      }
+    ]
+  },
+  "outputs": {
+    "item": [
+      {
+        "content": {
+          "item": "gtceu:salt_dust"
+        },
+        "chance": 9500
+      },
+      {
+        "content": {
+          "item": "gtceu:rock_salt_dust"
+        },
+        "chance": 8000
+      },
+      {
+        "content": {
+          "item": "gtceu:saltpeter_dust"
+        },
+        "chance": 5000
+      }
+    ]
+  },
+  "tickInputs": {
+    "eu": [
+      {
+        "content": 30
+      }
+    ]
+  }
+}
