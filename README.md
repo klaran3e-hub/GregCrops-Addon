@@ -1,6 +1,8 @@
 # GregCrops Addon
 
-![GregCrops Addon banner showing the addon's crops and harvesters in Minecraft](docs/media/banner-github.png)
+![GregCrops Addon: a central Crop Manager surrounded by crops on sticks](docs/media/banner-github-imagegen.png)
+
+*Cover finished with ImageGen using a screenshot from the test world.*
 
 [Русское описание](README.ru.md) · [Beta releases](https://github.com/klaran3e-hub/GregCrops-Addon/releases) · [Crop catalog](docs/crops.md)
 
@@ -13,6 +15,8 @@ The catalog contains **94 crop varieties**. It includes familiar crops grown on 
 Resource crops include Copper Cotton, Diamond Reed, Emerald Vine, Red Wheat, Oil Berries and Steeleafranks. Some varieties need a matching block below the farmland to finish growing. Many harvests can be processed into native GregTech materials or fluids.
 
 On tilled farmland, place crop sticks and plant seeds. Put a second set of sticks on an empty block between mature parents to prepare a cross. The Cropnalyzer identifies unknown seeds and reveals **Growth, Gain and Resistance** through successive scans. Seeds in the GregCrops creative tab are identified and start at **1/1/1**.
+
+To improve a line, scan the offspring and replant the strongest seeds. With two parents, each gene is their rounded-down average plus a random change from −2 to +2.
 
 ![Different crops growing on crop sticks](docs/media/crops-on-sticks.png)
 
