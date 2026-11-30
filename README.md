@@ -4,7 +4,7 @@
 
 *Cover finished with ImageGen using a screenshot from the test world.*
 
-[Русское описание](README.ru.md) · [Beta releases](https://github.com/klaran3e-hub/GregCrops-Addon/releases) · [Crop catalog](docs/crops.md)
+[Beta releases](https://github.com/klaran3e-hub/GregCrops-Addon/releases) · [Crop catalog](docs/crops.md)
 
 GregCrops Addon adds crop-stick breeding and automated harvesting to **GregTech CEu Modern on Minecraft 1.20.1 Forge**. Start with a few planted rows, breed new varieties, and connect your farm to a GregTech production line.
 
