@@ -20,7 +20,7 @@ public abstract class CropVanilla extends Ic2CropCard {
 
     protected abstract ItemStack getBaseSeeds(CropBed crop);
 
-    protected abstract ItemStack getProduct(CropBed crop);
+    protected ItemStack getProduct(CropBed crop) { return getTypicalGain(); }
 
     @Override
     public ItemStack getGain(CropBed crop) {

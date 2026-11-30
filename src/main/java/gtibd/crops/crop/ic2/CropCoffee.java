@@ -43,7 +43,7 @@ public class CropCoffee extends Ic2CropCard {
         if (crop.getCurrentAge() == this.getMaxAge() - 2) {
             return (int)((double)super.getGrowthDuration(crop) * 0.5);
         }
-        if (crop.getCurrentAge() == this.getMaxAge() - 3) {
+        if (crop.getCurrentAge() == this.getMaxAge() - 1) {
             return (int)((double)super.getGrowthDuration(crop) * 1.5);
         }
         return super.getGrowthDuration(crop);
@@ -55,11 +55,14 @@ public class CropCoffee extends Ic2CropCard {
     }
 
     @Override
+    protected ItemStack getTypicalGain() { return new ItemStack(CropContent.COFFEE_BEANS.get()); }
+
+    @Override
     public ItemStack getGain(CropBed crop) {
         if (crop.getCurrentAge() == this.getMaxAge() - 1) {
             return ItemStack.EMPTY;
         }
-        return new ItemStack(CropContent.COFFEE_BEANS.get());
+        return getTypicalGain();
     }
 
     @Override

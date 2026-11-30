@@ -4,7 +4,7 @@ license="See bundled license notices"
 
 [[mods]]
 modId="gtibdcrops"
-version="0.0.1"
+version="0.3.0-beta.4"
 displayName="GregCrops Addon"
 logoFile="gregcrops-logo.png"
 displayURL="https://www.curseforge.com/minecraft/mc-mods/gregcrops-addon"

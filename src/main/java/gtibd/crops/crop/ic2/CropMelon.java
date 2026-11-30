@@ -4,6 +4,7 @@ import gtibd.crops.crop.CropBed;
 import gtibd.crops.crop.CropVanillaStem;
 import gtibd.crops.crop.Ic2CropType;
 import gtibd.crops.math.CropProperties;
+import java.util.List;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Blocks;
@@ -27,6 +28,11 @@ public class CropMelon extends CropVanillaStem {
     @Override
     public String[] getAttributes() {
         return new String[]{"Green", "Food", "Stem"};
+    }
+
+    @Override
+    public List<ItemStack> harvestExamples() {
+        return List.of(new ItemStack(Blocks.MELON), new ItemStack(Items.MELON_SLICE));
     }
 
     @Override

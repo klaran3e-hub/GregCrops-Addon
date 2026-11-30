@@ -2,15 +2,19 @@ package gtibd.crops.crop.ic2;
 
 import gtibd.crops.crop.CropBase;
 import gtibd.crops.crop.CropBed;
+import gtibd.crops.crop.CropSubstrate;
 import gtibd.crops.crop.Ic2CropType;
 import gtibd.crops.math.CropProperties;
 import java.util.Collection;
+import java.util.List;
+import java.util.Optional;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.Block;
 
 /** Ported from IndustrialCraft 2 2.9.40. */
 public class CropBaseMetalCommon extends CropBase {
+    private static final int ROOT_LENGTH = 5;
     protected final String[] cropAttributes;
     protected final Collection<TagKey<Block>> cropRootsRequirement;
 
@@ -50,11 +54,17 @@ public class CropBaseMetalCommon extends CropBase {
 
     @Override
     public int getRootsLength(CropBed crop) {
-        return 5;
+        return ROOT_LENGTH;
     }
 
     @Override
-    public ItemStack getGain(CropBed crop) {
+    public Optional<CropSubstrate> growthSubstrate() {
+        if (cropRootsRequirement == null || cropRootsRequirement.isEmpty()) return Optional.empty();
+        return Optional.of(CropSubstrate.fromTags(cropRootsRequirement, List.of(), ROOT_LENGTH - 1, true));
+    }
+
+    @Override
+    protected ItemStack getTypicalGain() {
         return this.cropDrop.copy();
     }
 

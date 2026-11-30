@@ -26,7 +26,7 @@ public class CropBaseMushroom extends CropBase {
     }
 
     @Override
-    public ItemStack getGain(CropBed crop) {
+    protected ItemStack getTypicalGain() {
         return this.cropDrop.copy();
     }
 

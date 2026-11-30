@@ -25,7 +25,7 @@ public class CropPumpkin extends CropVanillaStem {
     }
 
     @Override
-    protected ItemStack getProduct(CropBed crop) {
+    protected ItemStack getTypicalGain() {
         return new ItemStack(Blocks.PUMPKIN);
     }
 

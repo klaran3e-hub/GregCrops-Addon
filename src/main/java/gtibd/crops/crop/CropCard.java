@@ -2,7 +2,10 @@ package gtibd.crops.crop;
 
 import gtibd.crops.math.CropProperties;
 import gtibd.crops.math.Ic2CropMath;
+import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.List;
+import java.util.Optional;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
@@ -41,8 +44,23 @@ public abstract class CropCard {
     public int getOptimalHarvestAge(CropBed crop) { return maxAge; }
     public boolean canBeHarvested(CropBed crop) { return crop.getCurrentAge() == maxAge; }
     public double dropGainChance() { return Math.pow(0.95, getProperties().tier()); }
-    public ItemStack getGain(CropBed crop) { return ItemStack.EMPTY; }
+    protected ItemStack getTypicalGain() { return ItemStack.EMPTY; }
+    public ItemStack getGain(CropBed crop) { return getTypicalGain(); }
     public ItemStack[] getGains(CropBed crop) { return new ItemStack[]{getGain(crop)}; }
+    public List<ItemStack> harvestDrops(CropBed crop) {
+        int gain = crop.getStatGain();
+        int rolls = Ic2CropMath.harvestRolls(dropGainChance(), gain, crop.random().nextGaussian());
+        List<ItemStack> drops = new ArrayList<>();
+        for (int i = 0; i < rolls; i++) {
+            for (ItemStack drop : getGains(crop)) {
+                if (!drop.isEmpty() && crop.random().nextInt(100) <= gain) drop.grow(1);
+                drops.add(drop);
+            }
+        }
+        return drops;
+    }
+    public List<ItemStack> harvestExamples() { return List.of(getTypicalGain()); }
+    public Optional<CropSubstrate> growthSubstrate() { return Optional.empty(); }
     public int getAgeAfterHarvest(CropBed crop) { return 0; }
     public boolean onLeftClick(CropBed crop, Player player) { return crop.pick(); }
     public float dropSeedChance(CropBed crop) { return Ic2CropMath.seedChance(crop.getCurrentAge(), getProperties().tier()); }

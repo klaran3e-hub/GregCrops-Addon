@@ -39,7 +39,7 @@ public class CropCocoa extends Ic2CropCard {
     }
 
     @Override
-    public ItemStack getGain(CropBed crop) {
+    protected ItemStack getTypicalGain() {
         return new ItemStack(Items.COCOA_BEANS);
     }
 

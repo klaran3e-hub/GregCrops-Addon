@@ -5,6 +5,7 @@ import gtibd.crops.crop.CropBed;
 import gtibd.crops.crop.Ic2CropType;
 import gtibd.crops.math.CropProperties;
 import java.util.ArrayList;
+import java.util.List;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 
@@ -42,6 +43,14 @@ public class CropBaseSapling extends CropBase {
     @Override
     public boolean canGrow(CropBed crop) {
         return crop.getCurrentAge() < this.getMaxAge() && crop.getLightLevel() >= 9;
+    }
+
+    @Override
+    public List<ItemStack> harvestExamples() {
+        if (getId().equalsIgnoreCase("oak_sapling")) {
+            return List.of(cropDrop.copy(), cropSapling.copy(), new ItemStack(Items.APPLE));
+        }
+        return List.of(cropDrop.copy(), cropSapling.copy());
     }
 
     @Override

@@ -33,5 +33,5 @@ final class SaltyRootCrop extends LegacyCropCard {
     }
 
     @Override
-    public ItemStack getGain(CropBed crop) { return CropContent.SALTY_ROOT.get().getDefaultInstance(); }
+    protected ItemStack getTypicalGain() { return CropContent.SALTY_ROOT.get().getDefaultInstance(); }
 }

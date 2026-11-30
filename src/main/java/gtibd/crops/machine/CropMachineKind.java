@@ -12,6 +12,8 @@ enum CropMachineKind {
     enum Role { WEED_EX, FERTILIZER, OUTPUT }
     record Position(Role role, int x, int y) {}
 
+    static final int WORK_INTERVAL = 100;
+    static final int TICKS_PER_AMP = 50;
     static final int INVENTORY_SIZE = 21;
     static final int FIRST_WEED_EX = 1;
     static final int FIRST_FERTILIZER = 3;

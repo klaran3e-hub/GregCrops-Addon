@@ -1,13 +1,19 @@
 package gtibd.crops.crop;
 
+import com.gregtechceu.gtceu.api.data.chemical.ChemicalHelper;
+import com.gregtechceu.gtceu.api.data.tag.TagPrefix;
 import gtibd.crops.math.CropProperties;
+import java.util.Arrays;
+import java.util.List;
+import java.util.Optional;
 import java.util.concurrent.ThreadLocalRandom;
-import java.util.function.Supplier;
+import java.util.stream.Stream;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 
 /** Ported from GT5-Unofficial GTBaseCrop. */
 final class GTBaseCrop extends LegacyCropCard {
+    private static final int ROOT_LENGTH = 5;
     private final GtCropCatalog.Entry entry;
     private final int harvestAge;
     private final int afterHarvest;
@@ -32,7 +38,18 @@ final class GTBaseCrop extends LegacyCropCard {
     public CropProperties getProperties() { return entry.properties(); }
 
     @Override
-    public int getRootsLength(CropBed crop) { return 5; }
+    public int getRootsLength(CropBed crop) { return ROOT_LENGTH; }
+
+    @Override
+    public Optional<CropSubstrate> growthSubstrate() {
+        var material = entry.substrate();
+        if (material == null) return Optional.empty();
+        var tags = Arrays.asList(ChemicalHelper.getBlockTag(TagPrefix.block, material),
+                ChemicalHelper.getBlockTag(TagPrefix.ore, material));
+        var blocks = Arrays.asList(ChemicalHelper.getBlock(TagPrefix.block, material),
+                ChemicalHelper.getBlock(TagPrefix.ore, material));
+        return Optional.of(CropSubstrate.fromTags(tags, blocks, ROOT_LENGTH - 1, false));
+    }
 
     @Override
     public int getAgeAfterHarvest(CropBed crop) { return afterHarvest; }
@@ -65,7 +82,15 @@ final class GTBaseCrop extends LegacyCropCard {
                 if (!extra.isEmpty()) return extra;
             }
         }
-        return entry.drop().get();
+        return getTypicalGain();
+    }
+
+    @Override
+    protected ItemStack getTypicalGain() { return entry.drop().get(); }
+
+    @Override
+    public List<ItemStack> harvestExamples() {
+        return Stream.concat(Stream.of(entry.drop()), entry.extraDrops().stream()).map(drop -> drop.get()).toList();
     }
 
     @Override

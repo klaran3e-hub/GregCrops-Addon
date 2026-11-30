@@ -34,7 +34,7 @@ public class CropHops extends Ic2CropCard {
     }
 
     @Override
-    public ItemStack getGain(CropBed crop) {
+    protected ItemStack getTypicalGain() {
         return new ItemStack(CropContent.HOPS.get());
     }
 

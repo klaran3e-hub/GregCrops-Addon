@@ -4,6 +4,7 @@ import gtibd.crops.crop.CropBed;
 import gtibd.crops.crop.Ic2CropCard;
 import gtibd.crops.crop.Ic2CropType;
 import gtibd.crops.math.CropProperties;
+import java.util.List;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
@@ -35,13 +36,11 @@ public class CropReed extends Ic2CropCard {
     }
 
     @Override
-    public boolean canBeHarvested(CropBed crop) {
-        return crop.getCurrentAge() > 0;
-    }
+    protected ItemStack getTypicalGain() { return new ItemStack(Items.SUGAR_CANE); }
 
     @Override
-    public ItemStack getGain(CropBed crop) {
-        return new ItemStack(Items.SUGAR_CANE, crop.getCurrentAge());
+    public List<ItemStack> harvestDrops(CropBed crop) {
+        return List.of(new ItemStack(Items.SUGAR_CANE, 1 + crop.random().nextInt(4)));
     }
 
     @Override
@@ -51,6 +50,6 @@ public class CropReed extends Ic2CropCard {
 
     @Override
     public int getGrowthDuration(CropBed crop) {
-        return 200;
+        return 72;
     }
 }

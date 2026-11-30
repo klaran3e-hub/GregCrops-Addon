@@ -25,6 +25,11 @@ public class CropBeetroots extends CropVanilla {
 
     @Override
     public ItemStack getProduct(CropBed crop) {
+        return getTypicalGain();
+    }
+
+    @Override
+    protected ItemStack getTypicalGain() {
         return new ItemStack(Items.BEETROOT, 1);
     }
 

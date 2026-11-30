@@ -4,6 +4,7 @@ import gtibd.crops.crop.CropBed;
 import gtibd.crops.crop.Ic2CropCard;
 import gtibd.crops.crop.Ic2CropType;
 import gtibd.crops.math.CropProperties;
+import java.util.List;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 
@@ -36,6 +37,11 @@ public class CropPotato extends Ic2CropCard {
     @Override
     public boolean canBeHarvested(CropBed crop) {
         return crop.getCurrentAge() >= this.getMaxAge() - 1;
+    }
+
+    @Override
+    public List<ItemStack> harvestExamples() {
+        return List.of(new ItemStack(Items.POTATO), new ItemStack(Items.POISONOUS_POTATO));
     }
 
     @Override

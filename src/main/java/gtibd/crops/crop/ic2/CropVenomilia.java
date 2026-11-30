@@ -5,6 +5,7 @@ import gtibd.crops.crop.CropContent;
 import gtibd.crops.crop.Ic2CropCard;
 import gtibd.crops.crop.Ic2CropType;
 import gtibd.crops.math.CropProperties;
+import java.util.List;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.Entity;
@@ -47,6 +48,11 @@ public class CropVenomilia extends Ic2CropCard {
     @Override
     public int getOptimalHarvestAge(CropBed crop) {
         return 3;
+    }
+
+    @Override
+    public List<ItemStack> harvestExamples() {
+        return List.of(new ItemStack(CropContent.GRIN_POWDER.get()), new ItemStack(Items.PURPLE_DYE));
     }
 
     @Override

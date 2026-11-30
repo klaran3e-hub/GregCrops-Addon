@@ -7,6 +7,7 @@ import java.util.Comparator;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 
@@ -63,5 +64,14 @@ public final class CropCards {
             if (seed.count() <= stack.getCount()) return seed;
         }
         return null;
+    }
+
+    public static List<ItemStack> getBaseSeeds(CropCard card) {
+        return BASE_SEEDS.entrySet().stream()
+                .sorted(Map.Entry.comparingByKey(Comparator.comparing(BuiltInRegistries.ITEM::getKey)))
+                .flatMap(entry -> entry.getValue().stream()
+                        .filter(seed -> seed.card() == card)
+                        .map(seed -> new ItemStack(entry.getKey(), seed.count())))
+                .toList();
     }
 }

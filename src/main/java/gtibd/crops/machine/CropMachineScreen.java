@@ -31,6 +31,9 @@ public final class CropMachineScreen extends AbstractContainerScreen<CropMachine
     private static final ResourceLocation POWER = GtGuiTextures.texture("widget/button_power.png");
     private static final ResourceLocation WATER = GtGuiTextures.texture("icon/bucket_mode/water_drop.png");
     private static final ResourceLocation MATURE = GtGuiTextures.texture("widget/button_check.png");
+    private static final int ENERGY_LEFT = 111;
+    private static final int ENERGY_TOP = 67;
+    private static final int ENERGY_WIDTH = 55;
     private static final String[] OPTIONS = {"care", "harvest", "maturity"};
 
     public CropMachineScreen(CropMachineMenu menu, Inventory inventory, Component title) {
@@ -60,6 +63,8 @@ public final class CropMachineScreen extends AbstractContainerScreen<CropMachine
         renderTooltip(graphics, mouseX, mouseY);
         if (mouseX >= leftPos + 47 && mouseX < leftPos + 57 && mouseY >= topPos + 7 && mouseY < topPos + 61) {
             graphics.renderTooltip(font, Component.translatable("gtibdcrops.crop_manager.water", menu.water(), menu.waterCapacity()), mouseX, mouseY);
+        } else if (isHovering(ENERGY_LEFT, ENERGY_TOP, ENERGY_WIDTH, 8, mouseX, mouseY)) {
+            graphics.renderTooltip(font, Component.translatable("gtibdcrops.crop_manager.energy", menu.energyFill() / 100, menu.inputVoltage()), mouseX, mouseY);
         }
     }
 
@@ -71,6 +76,10 @@ public final class CropMachineScreen extends AbstractContainerScreen<CropMachine
         }
         GtGuiTextures.blitNineSlice(graphics, TANK, leftPos + 47, topPos + 7, 10, 54, 20, 58, 2);
         if (menu.water() > 0) drawWater(graphics);
+        int x = leftPos + ENERGY_LEFT;
+        int y = topPos + ENERGY_TOP;
+        graphics.fill(x, y, x + ENERGY_WIDTH, y + 8, 0xff272d35);
+        graphics.fill(x + 1, y + 1, x + 1 + (ENERGY_WIDTH - 2) * menu.energyFill() / 10000, y + 7, 0xff58a6ea);
         GtGuiTextures.blitNineSlice(graphics, TANK_GLASS, leftPos + 47, topPos + 7, 10, 54, 20, 58, 2);
     }
 

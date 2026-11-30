@@ -15,6 +15,7 @@ public final class CropMachineMenu extends AbstractContainerMenu {
     private final DataSlot flags;
     private final DataSlot waterLow;
     private final DataSlot waterHigh;
+    private final DataSlot energyFill;
 
     static CropMachineMenu read(int id, Inventory inventory, FriendlyByteBuf data) {
         if (!(inventory.player.level().getBlockEntity(data.readBlockPos()) instanceof CropMachine tile)) {
@@ -39,6 +40,7 @@ public final class CropMachineMenu extends AbstractContainerMenu {
         flags = addDataSlot(DataSlot.standalone());
         waterLow = addDataSlot(DataSlot.standalone());
         waterHigh = addDataSlot(DataSlot.standalone());
+        energyFill = addDataSlot(DataSlot.standalone());
         if (!inventory.player.level().isClientSide) updateCounters();
     }
 
@@ -52,11 +54,14 @@ public final class CropMachineMenu extends AbstractContainerMenu {
         flags.set(machine.flags());
         waterLow.set(machine.waterAmount() & 0xffff);
         waterHigh.set(machine.waterAmount() >>> 16);
+        energyFill.set(machine.energyFill());
     }
 
     boolean enabled(int button) { return (flags.get() & (1 << button)) != 0; }
     int water() { return (waterLow.get() & 0xffff) | waterHigh.get() << 16; }
     int waterCapacity() { return machine.kind().waterCapacity; }
+    int energyFill() { return energyFill.get(); }
+    long inputVoltage() { return machine.kind().voltage; }
 
     @Override
     public boolean clickMenuButton(Player player, int button) {

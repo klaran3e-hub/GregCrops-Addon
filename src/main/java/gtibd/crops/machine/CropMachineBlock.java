@@ -65,7 +65,7 @@ final class CropMachineBlock extends BaseEntityBlock {
     @Override
     public void onRemove(BlockState state, Level level, BlockPos pos, BlockState next, boolean moving) {
         if (!state.is(next.getBlock()) && !level.isClientSide && level.getBlockEntity(pos) instanceof CropMachine machine) {
-            for (int i = 0; i < machine.inventory().getSlots(); i++) popResource(level, pos, machine.inventory().getStackInSlot(i));
+            machine.dropContents(level);
         }
         super.onRemove(state, level, pos, next, moving);
     }

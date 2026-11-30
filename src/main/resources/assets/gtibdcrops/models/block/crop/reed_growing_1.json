@@ -1,7 +1,7 @@
 {
   "parent": "gtibdcrops:block/crop/growth/cross_tinted_740",
   "textures": {
-    "cross": "minecraft:block/sugar_cane"
+    "cross": "gtibdcrops:block/crop/reed_young"
   },
   "render_type": "minecraft:cutout"
 }

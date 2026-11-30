@@ -34,5 +34,8 @@ final class HempCrop extends LegacyCropCard {
     }
 
     @Override
-    public ItemStack getGain(CropBed crop) { return new ItemStack(Items.STRING, 1 + crop.random().nextInt(3)); }
+    protected ItemStack getTypicalGain() { return new ItemStack(Items.STRING); }
+
+    @Override
+    public ItemStack getGain(CropBed crop) { return getTypicalGain().copyWithCount(1 + crop.random().nextInt(3)); }
 }

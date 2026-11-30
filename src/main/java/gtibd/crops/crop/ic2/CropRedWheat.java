@@ -4,6 +4,7 @@ import gtibd.crops.crop.CropBed;
 import gtibd.crops.crop.Ic2CropCard;
 import gtibd.crops.crop.Ic2CropType;
 import gtibd.crops.math.CropProperties;
+import java.util.List;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
@@ -37,6 +38,11 @@ public class CropRedWheat extends Ic2CropCard {
     @Override
     public double dropGainChance() {
         return 0.5;
+    }
+
+    @Override
+    public List<ItemStack> harvestExamples() {
+        return List.of(new ItemStack(Items.REDSTONE), new ItemStack(Items.WHEAT));
     }
 
     @Override

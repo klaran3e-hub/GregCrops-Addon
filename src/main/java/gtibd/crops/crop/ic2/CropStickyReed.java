@@ -5,6 +5,7 @@ import gtibd.crops.crop.CropContent;
 import gtibd.crops.crop.Ic2CropCard;
 import gtibd.crops.crop.Ic2CropType;
 import gtibd.crops.math.CropProperties;
+import java.util.List;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
@@ -38,6 +39,11 @@ public class CropStickyReed extends Ic2CropCard {
     @Override
     public boolean canBeHarvested(CropBed crop) {
         return crop.getCurrentAge() > 0;
+    }
+
+    @Override
+    public List<ItemStack> harvestExamples() {
+        return List.of(CropContent.gtItem("sticky_resin"), new ItemStack(Items.SUGAR_CANE));
     }
 
     @Override

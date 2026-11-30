@@ -24,7 +24,7 @@ public class CropWheat extends CropVanilla {
     }
 
     @Override
-    public ItemStack getProduct(CropBed crop) {
+    protected ItemStack getTypicalGain() {
         return new ItemStack(Items.WHEAT, 1);
     }
 

@@ -62,7 +62,7 @@ public final class CropBed extends BlockEntity {
     }
 
     public static void serverTick(Level level, BlockPos pos, BlockState state, CropBed crop) {
-        long time = level.getGameTime();
+        long time = level.getGameTime() + Math.floorMod(pos.hashCode(), Ic2CropMath.TICK_RATE);
         if (time % Ic2CropMath.TICK_RATE == 0) crop.performTick(time);
     }
 
@@ -298,14 +298,7 @@ public final class CropBed extends BlockEntity {
     public List<ItemStack> performHarvest() {
         CropCard crop = getCrop();
         if (crop == null || !crop.canBeHarvested(this)) return null;
-        int rolls = Ic2CropMath.harvestRolls(crop.dropGainChance(), getStatGain(), random().nextGaussian());
-        List<ItemStack> output = new ArrayList<>();
-        for (int i = 0; i < rolls; i++) {
-            for (ItemStack drop : crop.getGains(this)) {
-                if (!drop.isEmpty() && random().nextInt(100) <= getStatGain()) drop.grow(1);
-                output.add(drop);
-            }
-        }
+        List<ItemStack> output = crop.harvestDrops(this);
         setCurrentAge(crop.getAgeAfterHarvest(this));
         return output;
     }
@@ -385,6 +378,7 @@ public final class CropBed extends BlockEntity {
     public boolean applyFertilizer(boolean manual) {
         if (storageNutrients >= 100) return false;
         storageNutrients += manual ? 100 : 90;
+        if (getLevel() != null) updateTerrainNutrients();
         setChanged();
         return true;
     }

@@ -45,7 +45,7 @@ public class CropColorFlower extends Ic2CropCard {
     }
 
     @Override
-    public ItemStack getGain(CropBed crop) {
+    protected ItemStack getTypicalGain() {
         return new ItemStack(DyeItem.byColor(this.color));
     }
 

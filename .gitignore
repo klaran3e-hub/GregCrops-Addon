@@ -5,3 +5,4 @@ run/
 dist/
 dependencies/
 reference/
+/*.zip
