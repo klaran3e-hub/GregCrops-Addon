@@ -402,7 +402,18 @@
   "gtibdcrops.jei.crop_guide.substrate": "До %s блоков под растением",
   "gtibdcrops.jei.crop_guide.solid_column": "Под грядкой без пустот",
   "gtibdcrops.jei.crop_guide.lava": "Разлейте лаву под грядкой",
-  "gtibdcrops.jei.crop_guide.uses": "U по урожаю — применение",
+  "gtibdcrops.jei.crop_guide.uses": "U по урожаю: применение",
   "gtibdcrops.jei.crop_guide.harvest_reed": "Урожай · 1–4",
-  "gtibdcrops.crop_manager.energy": "Заряд %1$s%% · вход до %2$s EU · средний расход 0,02 А"
+  "gtibdcrops.crop_manager.tooltip": "Собирает урожай и ухаживает за культурами на жердях вокруг себя",
+  "gtibdcrops.crop_manager.tooltip.usage": "§eПотребление: §f%s §7только во время сбора урожая или ухода",
+  "gtibdcrops.crop_manager.tooltip.water": "§7Вода нужна для полива культур в режиме ухода",
+  "gtibdcrops.crop_manager.draw": "%s EU/т (%s A @ %s§f)",
+  "gtibdcrops.crop_manager.energy.draw": "§eРасход: §f%s",
+  "gtibdcrops.crop_manager.energy.idle": "§eРасход: §f0 EU/т §7в простое",
+  "gtibdcrops.crop_manager.status.working": "Работает",
+  "gtibdcrops.crop_manager.status.idle": "Простаивает",
+  "gtibdcrops.crop_manager.status.no_power": "Нет энергии",
+  "gtibdcrops.crop_manager.status.output_full": "Выход заполнен",
+  "gtibdcrops.crop_manager.status.paused": "Приостановлен",
+  "config.jade.plugin_gtibdcrops.crop_manager": "Состояние сборщика урожая"
 }

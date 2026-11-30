@@ -41,7 +41,7 @@ There is a Crop Manager for each voltage tier **LV, MV, HV, EV, IV, LuV, ZPM and
 
 The machine checks a square centered on itself and reaches two blocks above and below its level.
 
-Supply GregTech EU and water, then choose how the machine tends and harvests nearby crops. You can extract the harvest with an item pipe and conveyor. Each tier has its own crafting recipe and casing design.
+Supply GregTech EU and water, then choose how the machine tends and harvests nearby crops. Every tier uses 8 EU/t, and only while it harvests or tends crops. You can extract the harvest with an item pipe and conveyor. Each tier has its own crafting recipe and casing design.
 
 ![All eight Crop Managers in one labelled row](docs/media/crop-managers.png)
 

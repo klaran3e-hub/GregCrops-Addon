@@ -1,13 +1,15 @@
 package gtibd.crops.machine;
 
-import com.gregtechceu.gtceu.api.capability.IControllable;
 import com.gregtechceu.gtceu.api.capability.IEnergyContainer;
+import com.gregtechceu.gtceu.api.capability.IWorkable;
 import com.gregtechceu.gtceu.api.capability.forge.GTCapability;
 import gtibd.crops.crop.CropBed;
 import gtibd.crops.crop.CropContent;
 import gtibd.crops.crop.Ic2Crops;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Locale;
+import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.nbt.CompoundTag;
@@ -39,7 +41,23 @@ import static gtibd.crops.machine.CropMachineKind.FIRST_WEED_EX;
 import static gtibd.crops.machine.CropMachineKind.INVENTORY_SIZE;
 
 /** GT5 MTECropHarvestor with GregTech EU, tiered coverage and configurable work modes. */
-public final class CropMachine extends BlockEntity implements MenuProvider, IControllable {
+public final class CropMachine extends BlockEntity implements MenuProvider, IWorkable {
+    /** What the last work cycle did, shown in the GUI and in Jade. */
+    enum Status {
+        WORKING(ChatFormatting.GREEN), IDLE(ChatFormatting.GOLD), NO_POWER(ChatFormatting.RED),
+        OUTPUT_FULL(ChatFormatting.RED), PAUSED(ChatFormatting.GRAY);
+
+        final ChatFormatting color;
+
+        Status(ChatFormatting color) { this.color = color; }
+
+        static Status of(int ordinal) { return values()[Math.floorMod(ordinal, values().length)]; }
+
+        Component text() {
+            return Component.translatable("gtibdcrops.crop_manager.status." + name().toLowerCase(Locale.ROOT)).withStyle(color);
+        }
+    }
+
     private final CropMachineKind kind;
     private final FluidTank water;
     private final ItemStackHandler items;
@@ -49,7 +67,8 @@ public final class CropMachine extends BlockEntity implements MenuProvider, ICon
     private LazyOptional<IItemHandler> outputCapability;
     private LazyOptional<IFluidHandler> waterCapability;
     private LazyOptional<IEnergyContainer> euCapability;
-    private LazyOptional<IControllable> controlCapability;
+    private LazyOptional<IWorkable> controlCapability;
+    private Status status = Status.IDLE;
     private boolean maintenance;
     private boolean harvesting = true;
     private boolean fullGrowth = true;
@@ -79,7 +98,8 @@ public final class CropMachine extends BlockEntity implements MenuProvider, ICon
     ItemStackHandler inventory() { return items; }
     CropMachineKind kind() { return kind; }
     int waterAmount() { return water.getFluidAmount(); }
-    int energyFill() { return (int) (energy.stored * 10000 / kind.energyCapacity); }
+    long energyStored() { return energy.stored; }
+    Status status() { return workingEnabled ? status : Status.PAUSED; }
 
     int flags() {
         return (maintenance ? 1 : 0) | (harvesting ? 2 : 0) | (fullGrowth ? 4 : 0);
@@ -123,7 +143,7 @@ public final class CropMachine extends BlockEntity implements MenuProvider, ICon
             if (capability == ForgeCapabilities.ITEM_HANDLER) return outputCapability.cast();
             if (capability == ForgeCapabilities.FLUID_HANDLER) return waterCapability.cast();
             if (capability == GTCapability.CAPABILITY_ENERGY_CONTAINER || capability == GTCapability.CAPABILITY_ENERGY_INFO_PROVIDER) return euCapability.cast();
-            if (capability == GTCapability.CAPABILITY_CONTROLLABLE) return controlCapability.cast();
+            if (capability == GTCapability.CAPABILITY_CONTROLLABLE || capability == GTCapability.CAPABILITY_WORKABLE) return controlCapability.cast();
         }
         return super.getCapability(capability, side);
     }
@@ -131,17 +151,24 @@ public final class CropMachine extends BlockEntity implements MenuProvider, ICon
     static void tick(Level level, BlockPos pos, BlockState state, CropMachine machine) {
         long time = level.getGameTime();
         int interval = CropMachineKind.WORK_INTERVAL;
-        if (time % interval == Math.floorMod(pos.hashCode(), interval)) machine.work(time);
+        if (Math.floorMod(time - pos.hashCode(), interval) == 0) machine.work(time);
     }
 
     void work(long time) {
+        Status previous = status;
+        status = runCycle(time);
+        if (status != previous) setChanged();
+    }
+
+    private Status runCycle(long time) {
         if (!pendingHarvest.isEmpty()) {
             pendingHarvest.replaceAll(this::storeHarvest);
             pendingHarvest.removeIf(ItemStack::isEmpty);
-            if (!pendingHarvest.isEmpty()) return;
+            if (!pendingHarvest.isEmpty()) return Status.OUTPUT_FULL;
         }
-        long cycleCost = kind.voltage * CropMachineKind.WORK_INTERVAL / CropMachineKind.TICKS_PER_AMP;
-        if (!workingEnabled || energy.stored < cycleCost || !hasHarvestSpace()) return;
+        if (!workingEnabled) return Status.PAUSED;
+        if (energy.stored < CropMachineKind.CYCLE_COST) return Status.NO_POWER;
+        if (!hasHarvestSpace()) return Status.OUTPUT_FULL;
         if (crops.isEmpty() || time >= nextCropScan) {
             findCrops();
             nextCropScan = time + 1200;
@@ -172,8 +199,9 @@ public final class CropMachine extends BlockEntity implements MenuProvider, ICon
             }
             if (!hasHarvestSpace()) break;
         }
-        if (worked) energy.changeEnergy(-cycleCost);
+        if (worked) energy.changeEnergy(-CropMachineKind.CYCLE_COST);
         if (refresh) crops.clear();
+        return worked ? Status.WORKING : Status.IDLE;
     }
 
     private void findCrops() {
@@ -252,6 +280,18 @@ public final class CropMachine extends BlockEntity implements MenuProvider, ICon
     @Override
     public Component getDisplayName() { return getBlockState().getBlock().getName(); }
 
+    /** Ticks into the current work cycle; GregTech's Jade provider shows it as a progress bar. */
+    @Override
+    public int getProgress() {
+        return level == null ? 0 : (int) Math.floorMod(level.getGameTime() - worldPosition.hashCode(), (long) getMaxProgress());
+    }
+
+    @Override
+    public int getMaxProgress() { return CropMachineKind.WORK_INTERVAL; }
+
+    @Override
+    public boolean isActive() { return status() == Status.WORKING; }
+
     @Override
     public boolean isWorkingEnabled() { return workingEnabled; }
 
@@ -282,6 +322,7 @@ public final class CropMachine extends BlockEntity implements MenuProvider, ICon
         tag.putBoolean("mHarvestEnabled", harvesting);
         tag.putBoolean("harvestFullGrowth", fullGrowth);
         tag.putBoolean("workingEnabled", workingEnabled);
+        tag.putByte("status", (byte) status.ordinal());
     }
 
     @Override
@@ -300,19 +341,19 @@ public final class CropMachine extends BlockEntity implements MenuProvider, ICon
         harvesting = !tag.contains("mHarvestEnabled") || tag.getBoolean("mHarvestEnabled");
         fullGrowth = !tag.contains("harvestFullGrowth") || tag.getBoolean("harvestFullGrowth");
         workingEnabled = !tag.contains("workingEnabled") || tag.getBoolean("workingEnabled");
+        status = Status.of(tag.getByte("status"));
     }
 
     private final class ManagerEnergy implements IEnergyContainer {
         private long stored;
         private long inputTick = Long.MIN_VALUE;
 
-
+        /** Takes at most one amp per tick, like a single-amp GregTech machine. */
         @Override
         public long acceptEnergyFromNetwork(Direction side, long voltage, long amperage) {
             if (level == null || level.isClientSide || voltage < 1 || voltage > kind.voltage || amperage < 1) return 0;
             long tick = level.getGameTime();
-            if (inputTick != Long.MIN_VALUE && tick - inputTick < CropMachineKind.TICKS_PER_AMP) return 0;
-            if (kind.energyCapacity - stored < voltage) return 0;
+            if (tick == inputTick || kind.energyCapacity - stored < voltage) return 0;
             changeEnergy(voltage);
             inputTick = tick;
             return 1;

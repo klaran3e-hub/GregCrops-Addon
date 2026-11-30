@@ -4,7 +4,7 @@ plugins {
 }
 
 group = 'gtibd.crops'
-version = '0.3.0-beta.4'
+version = '0.3.0-beta.5'
 
 base { archivesName = 'gregcrops-addon' }
 java.toolchain.languageVersion = JavaLanguageVersion.of(17)
@@ -15,6 +15,7 @@ legacyForge {
 }
 
 def gregTechJar = providers.gradleProperty('gregTechJar').orElse('dependencies/gtceu-1.20.1-7.5.3.jar')
+def jadeJar = providers.gradleProperty('jadeJar').orElse('dependencies/Jade-1.20.1-Forge-11.13.3.jar')
 repositories {
     maven {
         url = 'https://maven.blamejared.com'
@@ -23,6 +24,7 @@ repositories {
 }
 dependencies {
     compileOnly files(gregTechJar.map { file(it) })
+    compileOnly files(jadeJar.map { file(it) })
     compileOnly 'mezz.jei:jei-1.20.1-common-api:15.20.0.129'
 }
 

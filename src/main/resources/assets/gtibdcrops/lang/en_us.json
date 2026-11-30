@@ -404,5 +404,16 @@
   "gtibdcrops.jei.crop_guide.lava": "Place lava below the farmland",
   "gtibdcrops.jei.crop_guide.uses": "U on a drop for uses",
   "gtibdcrops.jei.crop_guide.harvest_reed": "Yield · 1–4",
-  "gtibdcrops.crop_manager.energy": "Charge %1$s%% · input up to %2$s EU · average draw 0.02 A"
+  "gtibdcrops.crop_manager.tooltip": "Harvests and tends crops on crop sticks around itself",
+  "gtibdcrops.crop_manager.tooltip.usage": "§eUses: §f%s §7only while harvesting or tending crops",
+  "gtibdcrops.crop_manager.tooltip.water": "§7Water hydrates nearby crops in crop care mode",
+  "gtibdcrops.crop_manager.draw": "%s EU/t (%s A @ %s§f)",
+  "gtibdcrops.crop_manager.energy.draw": "§eDraw: §f%s",
+  "gtibdcrops.crop_manager.energy.idle": "§eDraw: §f0 EU/t §7while idle",
+  "gtibdcrops.crop_manager.status.working": "Working",
+  "gtibdcrops.crop_manager.status.idle": "Idle",
+  "gtibdcrops.crop_manager.status.no_power": "No power",
+  "gtibdcrops.crop_manager.status.output_full": "Output full",
+  "gtibdcrops.crop_manager.status.paused": "Paused",
+  "config.jade.plugin_gtibdcrops.crop_manager": "Crop Harvester status"
 }

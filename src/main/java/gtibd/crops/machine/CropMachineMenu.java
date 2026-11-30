@@ -15,7 +15,8 @@ public final class CropMachineMenu extends AbstractContainerMenu {
     private final DataSlot flags;
     private final DataSlot waterLow;
     private final DataSlot waterHigh;
-    private final DataSlot energyFill;
+    private final DataSlot status;
+    private final DataSlot[] energy = new DataSlot[4];
 
     static CropMachineMenu read(int id, Inventory inventory, FriendlyByteBuf data) {
         if (!(inventory.player.level().getBlockEntity(data.readBlockPos()) instanceof CropMachine tile)) {
@@ -40,7 +41,8 @@ public final class CropMachineMenu extends AbstractContainerMenu {
         flags = addDataSlot(DataSlot.standalone());
         waterLow = addDataSlot(DataSlot.standalone());
         waterHigh = addDataSlot(DataSlot.standalone());
-        energyFill = addDataSlot(DataSlot.standalone());
+        status = addDataSlot(DataSlot.standalone());
+        for (int i = 0; i < energy.length; i++) energy[i] = addDataSlot(DataSlot.standalone());
         if (!inventory.player.level().isClientSide) updateCounters();
     }
 
@@ -54,14 +56,23 @@ public final class CropMachineMenu extends AbstractContainerMenu {
         flags.set(machine.flags());
         waterLow.set(machine.waterAmount() & 0xffff);
         waterHigh.set(machine.waterAmount() >>> 16);
-        energyFill.set(machine.energyFill());
+        status.set(machine.status().ordinal());
+        long stored = machine.energyStored();
+        for (int i = 0; i < energy.length; i++) energy[i].set((int) (stored >>> 16 * i) & 0xffff);
     }
 
     boolean enabled(int button) { return (flags.get() & (1 << button)) != 0; }
     int water() { return (waterLow.get() & 0xffff) | waterHigh.get() << 16; }
     int waterCapacity() { return machine.kind().waterCapacity; }
-    int energyFill() { return energyFill.get(); }
-    long inputVoltage() { return machine.kind().voltage; }
+    CropMachineKind kind() { return machine.kind(); }
+    CropMachine.Status status() { return CropMachine.Status.of(status.get()); }
+
+    /** Stored EU, synced as four 16-bit parts because data slots carry shorts. */
+    long energyStored() {
+        long stored = 0;
+        for (int i = 0; i < energy.length; i++) stored |= (long) (energy[i].get() & 0xffff) << 16 * i;
+        return stored;
+    }
 
     @Override
     public boolean clickMenuButton(Player player, int button) {

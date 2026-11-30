@@ -1,7 +1,10 @@
 package gtibd.crops.machine;
 
+import com.gregtechceu.gtceu.api.GTValues;
+import com.gregtechceu.gtceu.utils.FormattingUtil;
 import gtibd.crops.GregCrops;
 import gtibd.crops.client.GtGuiTextures;
+import java.util.List;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.AbstractButton;
@@ -32,8 +35,10 @@ public final class CropMachineScreen extends AbstractContainerScreen<CropMachine
     private static final ResourceLocation WATER = GtGuiTextures.texture("icon/bucket_mode/water_drop.png");
     private static final ResourceLocation MATURE = GtGuiTextures.texture("widget/button_check.png");
     private static final int ENERGY_LEFT = 111;
-    private static final int ENERGY_TOP = 67;
-    private static final int ENERGY_WIDTH = 55;
+    private static final int ENERGY_TOP = 75;
+    private static final int ENERGY_WIDTH = 58;
+    private static final int ENERGY_HEIGHT = 6;
+    private static final int STATUS_TOP = 65;
     private static final String[] OPTIONS = {"care", "harvest", "maturity"};
 
     public CropMachineScreen(CropMachineMenu menu, Inventory inventory, Component title) {
@@ -53,7 +58,25 @@ public final class CropMachineScreen extends AbstractContainerScreen<CropMachine
 
     @Override
     protected void renderLabels(GuiGraphics graphics, int mouseX, int mouseY) {
-        // The original machine window leaves the panel to the slots and controls.
+        // The original machine window has no title; only the status sits above the energy bar.
+        Component status = menu.status().text();
+        float scale = Math.min(1.0f, (float) ENERGY_WIDTH / font.width(status));
+        graphics.pose().pushPose();
+        graphics.pose().translate(ENERGY_LEFT, STATUS_TOP + (1 - scale) * font.lineHeight / 2, 0);
+        graphics.pose().scale(scale, scale, 1);
+        graphics.drawString(font, status, 0, 0, 0xffffffff, false);
+        graphics.pose().popPose();
+    }
+
+    private List<Component> energyTooltip() {
+        CropMachineKind kind = menu.kind();
+        return List.of(
+                Component.translatable("gtceu.jade.energy_stored",
+                        FormattingUtil.formatNumbers(menu.energyStored()), FormattingUtil.formatNumbers(kind.energyCapacity)),
+                Component.translatable("gtceu.universal.tooltip.voltage_in", FormattingUtil.formatNumbers(kind.voltage), GTValues.VNF[kind.tier]),
+                menu.status() == CropMachine.Status.WORKING
+                        ? Component.translatable("gtibdcrops.crop_manager.energy.draw", kind.draw())
+                        : Component.translatable("gtibdcrops.crop_manager.energy.idle"));
     }
 
     @Override
@@ -63,8 +86,8 @@ public final class CropMachineScreen extends AbstractContainerScreen<CropMachine
         renderTooltip(graphics, mouseX, mouseY);
         if (mouseX >= leftPos + 47 && mouseX < leftPos + 57 && mouseY >= topPos + 7 && mouseY < topPos + 61) {
             graphics.renderTooltip(font, Component.translatable("gtibdcrops.crop_manager.water", menu.water(), menu.waterCapacity()), mouseX, mouseY);
-        } else if (isHovering(ENERGY_LEFT, ENERGY_TOP, ENERGY_WIDTH, 8, mouseX, mouseY)) {
-            graphics.renderTooltip(font, Component.translatable("gtibdcrops.crop_manager.energy", menu.energyFill() / 100, menu.inputVoltage()), mouseX, mouseY);
+        } else if (isHovering(ENERGY_LEFT, STATUS_TOP, ENERGY_WIDTH, ENERGY_TOP + ENERGY_HEIGHT - STATUS_TOP, mouseX, mouseY)) {
+            graphics.renderComponentTooltip(font, energyTooltip(), mouseX, mouseY);
         }
     }
 
@@ -78,8 +101,9 @@ public final class CropMachineScreen extends AbstractContainerScreen<CropMachine
         if (menu.water() > 0) drawWater(graphics);
         int x = leftPos + ENERGY_LEFT;
         int y = topPos + ENERGY_TOP;
-        graphics.fill(x, y, x + ENERGY_WIDTH, y + 8, 0xff272d35);
-        graphics.fill(x + 1, y + 1, x + 1 + (ENERGY_WIDTH - 2) * menu.energyFill() / 10000, y + 7, 0xff58a6ea);
+        int filled = (int) ((ENERGY_WIDTH - 2) * menu.energyStored() / menu.kind().energyCapacity);
+        graphics.fill(x, y, x + ENERGY_WIDTH, y + ENERGY_HEIGHT, 0xff272d35);
+        graphics.fill(x + 1, y + 1, x + 1 + Mth.clamp(filled, 0, ENERGY_WIDTH - 2), y + ENERGY_HEIGHT - 1, 0xffeee600);
         GtGuiTextures.blitNineSlice(graphics, TANK_GLASS, leftPos + 47, topPos + 7, 10, 54, 20, 58, 2);
     }
 
